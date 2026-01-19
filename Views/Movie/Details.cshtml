@@ -1,0 +1,19 @@
+﻿@model ASPCoreFirstApp.Models.Movie
+
+<h1>Details du Film</h1>
+
+<div>
+    <hr />
+    
+        <dl class="row border p-3 rounded shadow-sm bg-light">
+            <dt class="col-sm-3 fw-bold">ID :</dt>
+            <dd class="col-sm-9">@Model.Id</dd>
+
+            <dt class="col-sm-3 fw-bold">Nom :</dt>
+            <dd class="col-sm-9">@Model.Name</dd>
+        </dl>
+    
+</div>
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>

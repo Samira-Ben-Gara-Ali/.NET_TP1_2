@@ -1,0 +1,8 @@
+﻿@model ASPCoreFirstApp.ViewModels.MovieViewModel
+<h2>Films Favoris</h2>
+<h3>Client: @Model.customer.Name</h3>
+<h3>Les Films:</h3>
+@foreach (var item in Model.movies)
+{
+    <h3>@item.Name</h3>
+}
